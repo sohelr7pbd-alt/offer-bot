@@ -10062,3 +10062,15 @@ H-E-B: Buy $100 Visa/MC/Amex Gif
 2026-11-29 09:20:23 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
 2026-11-29 09:20:23 - BANK: RSS OK: 6
 2026-11-29 09:20:23 - BANK: DONE. New: 0
+2026-11-29 18:12:57 - BANK: === BANK RUN START ===
+2026-11-29 18:12:58 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-11-29 18:12:59 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-11-29 18:12:59 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-11-29 18:12:59 - BANK: RSS OK: 7
+2026-11-29 18:12:59 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Moneymaker Stack To Get New Cost
+2026-11-29 18:13:02 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Recap: Finnair Breach, Chase Bre
+2026-11-29 18:13:04 - BANK: DONE. New: 2
