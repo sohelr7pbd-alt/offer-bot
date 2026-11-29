@@ -10047,3 +10047,12 @@ H-E-B: Buy $100 Visa/MC/Amex Gif
 
 [CA, CO, UT In Branch] Columbia 
 2026-11-28 20:30:29 - BANK: DONE. New: 1
+2026-11-29 01:33:49 - BANK: === BANK RUN START ===
+2026-11-29 01:33:51 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-11-29 01:33:52 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-11-29 01:33:52 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-11-29 01:33:52 - BANK: RSS OK: 5
+2026-11-29 01:33:53 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[YMMV] Current: $100 Bonus For E
+2026-11-29 01:33:55 - BANK: DONE. New: 1
