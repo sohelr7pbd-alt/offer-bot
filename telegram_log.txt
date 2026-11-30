@@ -10074,3 +10074,12 @@ Moneymaker Stack To Get New Cost
 
 Recap: Finnair Breach, Chase Bre
 2026-11-29 18:13:04 - BANK: DONE. New: 2
+2026-11-30 00:18:29 - BANK: === BANK RUN START ===
+2026-11-30 00:18:30 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-11-30 00:18:31 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-11-30 00:18:31 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-11-30 00:18:31 - BANK: RSS OK: 7
+2026-11-30 00:18:32 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[NY] Cornerstone Community Feder
+2026-11-30 00:18:34 - BANK: DONE. New: 1
