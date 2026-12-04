@@ -10163,3 +10163,33 @@ MooMoo Brokerage Signup Bonus: U
 
 AmEx, Chase, Wells, U.S. Bank Of
 2026-12-03 09:54:21 - BANK: DONE. New: 7
+2026-12-04 07:01:09 - BANK: === BANK RUN START ===
+2026-12-04 07:01:11 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-04 07:01:12 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-04 07:01:12 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-04 07:01:12 - BANK: RSS OK: 10
+2026-12-04 07:01:13 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Credit Cards Increasing Priority
+2026-12-04 07:01:15 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+AmExGiftCard.com: 100% Off Purch
+2026-12-04 07:01:18 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[Targeted] Chase Amazon Visa: Sp
+2026-12-04 07:01:21 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+AmEx/Chase Offer: Turo, Spend $1
+2026-12-04 07:01:23 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Capital One Offers: 10% Back at 
+2026-12-04 07:01:26 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Capital One Shopping/Offers: 15-
+2026-12-04 07:01:29 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Delta To Look At ‘Second Chanc
+2026-12-04 07:01:31 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Wells Fargo Savings Interest Rat
+2026-12-04 07:01:33 - BANK: DONE. New: 8
