@@ -10217,3 +10217,9 @@ Bank Amerideals/Chase Offers: Ch
 
 Citi Offers: $10 Off Uber & Uber
 2026-12-04 22:58:07 - BANK: DONE. New: 4
+2026-12-05 04:02:19 - BANK: === BANK RUN START ===
+2026-12-05 04:02:20 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-05 04:02:22 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-05 04:02:22 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-05 04:02:22 - BANK: RSS OK: 9
+2026-12-05 04:02:22 - BANK: DONE. New: 0
