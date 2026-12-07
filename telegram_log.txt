@@ -10274,3 +10274,12 @@ Citi Offers: $10 Off Uber & Uber
 
 Panera Bread: Get $10 Bonus Card
 2026-12-07 01:13:43 - BANK: DONE. New: 1
+2026-12-07 09:51:04 - BANK: === BANK RUN START ===
+2026-12-07 09:51:06 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-07 09:51:07 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-07 09:51:07 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-07 09:51:07 - BANK: RSS OK: 8
+2026-12-07 09:51:07 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+TheGiftCardShop.com: 100% Off $5
+2026-12-07 09:51:09 - BANK: DONE. New: 1
