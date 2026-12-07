@@ -10283,3 +10283,33 @@ Panera Bread: Get $10 Bonus Card
 
 TheGiftCardShop.com: 100% Off $5
 2026-12-07 09:51:09 - BANK: DONE. New: 1
+2026-12-07 23:26:13 - BANK: === BANK RUN START ===
+2026-12-07 23:26:15 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-07 23:26:17 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-07 23:26:17 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-07 23:26:17 - BANK: RSS OK: 11
+2026-12-07 23:26:17 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Kroger Credit Card: $150 Bonus, 
+2026-12-07 23:26:20 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Alliant Credit Union $200-$350 C
+2026-12-07 23:26:23 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Navy Federal Credit Union (NFCU)
+2026-12-07 23:26:25 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Capital One Shopping: Up To 59.5
+2026-12-07 23:26:28 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Rakuten: $200 Bonus For Citi Str
+2026-12-07 23:26:30 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Chase To Restrict Referrals Acro
+2026-12-07 23:26:33 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Best Posts Last Week: Virgin Red
+2026-12-07 23:26:36 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Dear NerdWallet: My Credit Card 
+2026-12-07 23:26:38 - BANK: DONE. New: 8
