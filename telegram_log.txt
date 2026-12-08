@@ -10313,3 +10313,9 @@ Best Posts Last Week: Virgin Red
 
 Dear NerdWallet: My Credit Card 
 2026-12-07 23:26:38 - BANK: DONE. New: 8
+2026-12-08 08:30:49 - BANK: === BANK RUN START ===
+2026-12-08 08:30:51 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-08 08:30:52 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-08 08:30:52 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-08 08:30:52 - BANK: RSS OK: 11
+2026-12-08 08:30:52 - BANK: DONE. New: 0
