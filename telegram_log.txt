@@ -10319,3 +10319,18 @@ Dear NerdWallet: My Credit Card
 2026-12-08 08:30:52 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
 2026-12-08 08:30:52 - BANK: RSS OK: 11
 2026-12-08 08:30:52 - BANK: DONE. New: 0
+2026-12-08 20:47:46 - BANK: === BANK RUN START ===
+2026-12-08 20:47:47 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-08 20:47:49 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-08 20:47:49 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-08 20:47:49 - BANK: RSS OK: 10
+2026-12-08 20:47:49 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[Rumor] Chase Sapphire Vista Spe
+2026-12-08 20:47:52 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[MO, KS, IL OK, CO] Commerce Ban
+2026-12-08 20:47:54 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Ally Bank $300 Checking Bonus (E
+2026-12-08 20:47:56 - BANK: DONE. New: 3
