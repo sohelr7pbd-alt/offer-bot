@@ -10355,3 +10355,33 @@ Amex/Chase/U.S. Bank Offers: Get
 
 Capital One, Discover Student Cr
 2026-12-09 18:58:55 - BANK: DONE. New: 3
+2026-12-10 08:03:44 - BANK: === BANK RUN START ===
+2026-12-10 08:03:46 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-10 08:03:48 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-10 08:03:48 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-10 08:03:48 - BANK: RSS OK: 10
+2026-12-10 08:03:49 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Citi, AmEx, Chase, Wells, U.S. B
+2026-12-10 08:03:51 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[No Wait List] Robinhood Credit 
+2026-12-10 08:03:54 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+(Targeted) Paypal Rewards: Get 2
+2026-12-10 08:03:57 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[SC, NC, GA, TN, VA] Sharonview 
+2026-12-10 08:03:59 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Wells Fargo Premier Autograph Ca
+2026-12-10 08:04:02 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Farmers Insurance Federal Credit
+2026-12-10 08:04:04 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Citi/Wells/USB/Chase/BofA Offers
+2026-12-10 08:04:07 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+New eBay Credit Card Earns Up to
+2026-12-10 08:04:09 - BANK: DONE. New: 8
