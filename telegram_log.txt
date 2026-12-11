@@ -10385,3 +10385,24 @@ Citi/Wells/USB/Chase/BofA Offers
 
 New eBay Credit Card Earns Up to
 2026-12-10 08:04:09 - BANK: DONE. New: 8
+2026-12-11 01:33:45 - BANK: === BANK RUN START ===
+2026-12-11 01:33:46 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-11 01:33:48 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-11 01:33:48 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-11 01:33:48 - BANK: RSS OK: 8
+2026-12-11 01:33:48 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+TheGiftCardShop.com: 100% Off $5
+2026-12-11 01:33:50 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+(YMMV) Bank of America Business 
+2026-12-11 01:33:53 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+inKind Referral Bonus Increased 
+2026-12-11 01:33:55 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+AmEx Offers: $5 off $25 Starbuck
+2026-12-11 01:33:58 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+(Repost: 20% Back) Maximizing Th
+2026-12-11 01:34:00 - BANK: DONE. New: 5
