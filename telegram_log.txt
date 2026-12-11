@@ -10406,3 +10406,15 @@ AmEx Offers: $5 off $25 Starbuck
 
 (Repost: 20% Back) Maximizing Th
 2026-12-11 01:34:00 - BANK: DONE. New: 5
+2026-12-11 17:04:01 - BANK: === BANK RUN START ===
+2026-12-11 17:04:02 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-11 17:04:04 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-11 17:04:04 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-11 17:04:04 - BANK: RSS OK: 7
+2026-12-11 17:04:04 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[KY only] Transcend Credit Union
+2026-12-11 17:04:06 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Citi Costco Credit Card $75 Sign
+2026-12-11 17:04:08 - BANK: DONE. New: 2
