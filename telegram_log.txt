@@ -10445,3 +10445,12 @@ Amazon: Get $15 Credit With $75
 
 Citi Dividend 5% Categories For 
 2026-12-13 00:42:33 - BANK: DONE. New: 4
+2026-12-13 13:58:07 - BANK: === BANK RUN START ===
+2026-12-13 13:58:08 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-13 13:58:10 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-13 13:58:10 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-13 13:58:10 - BANK: RSS OK: 11
+2026-12-13 13:58:10 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+ShopRite: Purchase $100 In Gift 
+2026-12-13 13:58:12 - BANK: DONE. New: 1
