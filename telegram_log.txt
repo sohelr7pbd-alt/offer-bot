@@ -10538,3 +10538,36 @@ Chase Freedom 5% Categories for
 
 About That Coinbase 4% Cashback 
 2026-12-16 18:18:46 - BANK: DONE. New: 1
+2026-12-17 00:17:34 - BANK: === BANK RUN START ===
+2026-12-17 00:17:35 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-17 00:17:37 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-17 00:17:37 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-17 00:17:37 - BANK: RSS OK: 12
+2026-12-17 00:17:37 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Uber Planning On Launching New C
+2026-12-17 00:17:40 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+(Update) X Money Review – 6% A
+2026-12-17 00:17:42 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Amazon: Purchase $20 In Coca-Col
+2026-12-17 00:17:45 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Best Current Credit Card Sign Up
+2026-12-17 00:17:47 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Samsung Wallet: Get $20 After Tw
+2026-12-17 00:17:50 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+(Repost) Citi Strata Elite Signu
+2026-12-17 00:17:52 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Rakuten Adds More Citi Cards To 
+2026-12-17 00:17:55 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Capital One Offers: 10%-21% Back
+2026-12-17 00:17:57 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Capital One Offers: Amazon, Aldi
+2026-12-17 00:17:59 - BANK: DONE. New: 9
