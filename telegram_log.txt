@@ -10664,3 +10664,21 @@ Capital One Offers: Amazon, Aldi
 
 Rakuten Adds More Citi Cards To 
 2026-12-19 20:28:46 - BANK: DONE. New: 1
+2026-12-19 23:25:44 - BANK: === BANK RUN START ===
+2026-12-19 23:25:46 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-19 23:25:47 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-19 23:25:47 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-19 23:25:47 - BANK: RSS OK: 7
+2026-12-19 23:25:47 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[WA Only] TAPCO Credit Union $15
+2026-12-19 23:25:50 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[WA, In Branch Only] Cashmere Va
+2026-12-19 23:25:52 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[NM, CA, AZ, TX, CO, Existing Cu
+2026-12-19 23:25:54 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+[IA, Des Moines Area] VisionBank
+2026-12-19 23:25:56 - BANK: DONE. New: 4
