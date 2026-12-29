@@ -11067,3 +11067,22 @@ Starlink: $100 Cash Signup Bonus
 2026-12-29 11:48:28 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
 2026-12-29 11:48:28 - BANK: RSS OK: 12
 2026-12-29 11:48:28 - BANK: DONE. New: 0
+2026-12-29 19:19:32 - BANK: === BANK RUN START ===
+2026-12-29 19:19:34 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-29 19:19:35 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-29 19:19:35 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-29 19:19:35 - BANK: RSS OK: 13
+2026-12-29 19:19:36 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Capital One Shopping/Offers: up 
+2026-12-29 19:19:38 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+Bilt Credit Card Ending the Rent
+2026-12-29 19:19:41 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+PSECU $300 Checking Bonus
+https:
+2026-12-29 19:19:44 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+5 Ways Amex Corporate™ Can Hel
+2026-12-29 19:19:46 - BANK: DONE. New: 4
