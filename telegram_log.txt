@@ -11107,3 +11107,12 @@ Citi Strata Elite Signup Bonus:
 
 Rakuten Adds More Citi Cards To 
 2026-12-30 07:27:59 - BANK: DONE. New: 2
+2026-12-30 15:30:28 - BANK: === BANK RUN START ===
+2026-12-30 15:30:30 - BANK: RSS BLOCK: https://www.bankrate.com/rss/
+2026-12-30 15:30:31 - BANK: RSS BLOCK: https://www.reddit.com/r/churning/.rss
+2026-12-30 15:30:31 - BANK: RSS BLOCK: https://www.reddit.com/r/BankBonuses/.rss
+2026-12-30 15:30:31 - BANK: RSS OK: 10
+2026-12-30 15:30:31 - BANK: SMS Sent: 🏦 BANK OFFER ALERT 🏦
+
+SoFi Checking & Savings $400 + $
+2026-12-30 15:30:33 - BANK: DONE. New: 1
